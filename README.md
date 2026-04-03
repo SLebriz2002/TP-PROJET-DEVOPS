@@ -2,7 +2,7 @@
 
 > **TP DevOps · S8 SIIA** — Application de gestion de tâches développée en PHP avec MySQL.
 
-## 📁 Structure du projet
+## Structure du projet
 
 ```
 TP-PROJET-DEVOPS/
@@ -17,13 +17,13 @@ TP-PROJET-DEVOPS/
 └── README.md
 ```
 
-## ⚙️ Prérequis
+##  Prérequis
 
 - PHP >= 7.4 (avec extension PDO_MySQL)
-- MySQL / MariaDB
+- MySQL 
 - Git
 
-## 🚀 Installation & Lancement
+##  Installation & Lancement
 
 ### 1. Créer la base de données
 
@@ -53,7 +53,7 @@ php -S localhost:8000
 
 Accéder à l'application : **http://localhost:8000**
 
-## 🔧 Commandes Git utilisées
+##  Commandes Git utilisées
 
 ```bash
 # Initialisation
@@ -73,7 +73,7 @@ git checkout develop
 git merge feature/add-style
 ```
 
-## 🏗️ Cycle DevOps appliqué
+##  Cycle DevOps appliqué
 
 | Étape     | Action réalisée                        |
 |-----------|----------------------------------------|
